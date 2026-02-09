@@ -1,0 +1,6 @@
+[project]
+name = "termdash-time"
+version = "0.1.0"
+
+[project.entry-points."termdash.plugins"]
+"core.time" = "termdash_time.plugin:plugin"
